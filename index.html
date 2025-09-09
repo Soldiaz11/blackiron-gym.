@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Black Iron Gym</title>
+  <meta name="description" content="Gimnasio moderno con entrenadores certificados, salas equipadas y planes flexibles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- ====== Header / Nav fijo ====== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">Black<span>Iron</span> Gym</a>
+
+      <!-- Menú responsive sin JS (checkbox hack) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir menú" />
+      <label for="nav-toggle" class="burger" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#acerca">Acerca de</a></li>
+          <li><a href="#instalaciones">Instalaciones</a></li>
+          <li><a href="#suscripciones">Suscripciones</a></li>
+          <li><a class="btn-nav" href="#contacto">Contáctanos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ====== Inicio / Hero ====== -->
+  <main id="inicio">
+    <section class="hero" role="banner" aria-label="Sección inicial con llamada a la acción">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Entrená fuerte. <br><span>Viví mejor.</span></h1>
+          <p>Equipamiento de última generación, clases funcionales y entrenadores certificados. Abrimos de <strong>6 a 23 hs</strong>, todos los días.</p>
+          <a class="btn-cta" href="#suscripciones">Ver planes</a>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1600&auto=format&fit=crop" alt="Atleta levantando pesas en un gimnasio moderno">
+        </figure>
+      </div>
+      
+    </section>
+
+    <!-- ====== Acerca de nosotros ====== -->
+    <section id="acerca" class="section">
+      <div class="container about-grid">
+        <article>
+          <h2>Acerca de nosotros</h2>
+          <p><strong>Black Iron</strong> nació para romper la monotonía. Somos un equipo de coaches certificados que combina ciencia del entrenamiento con un ambiente motivador y seguro. Nuestro método integra fuerza, movilidad y acondicionamiento para que progreses desde tu primer día.</p>
+          <ul class="checklist">
+            <li>Plan de bienvenida con evaluación inicial</li>
+            <li>Rutinas personalizadas y seguimiento mensual</li>
+            <li>Sector cardio y área de levantamientos olímpicos</li>
+            <li>Clases grupales reducidas (máx. 12 personas)</li>
+            <li>Duchas y lockers individuales</li>
+          </ul>
+        </article>
+        <aside class="stats">
+          <div class="stat"><span>+1200</span> socios activos</div>
+          <div class="stat"><span>35</span> máquinas de fuerza</div>
+          <div class="stat"><span>7</span> coaches certificados</div>
+          <div class="stat"><span>365</span> días abiertos</div>
+        </aside>
+      </div>
+
+      <!-- Testimonios -->
+      <div class="container">
+        <h3 class="subtle">Lo que dice nuestra comunidad</h3>
+        <div class="testimonials">
+          <figure class="card-testimonial">
+            <blockquote>“En 3 meses gané fuerza y mejoré mi postura. El ambiente es de 10.”</blockquote>
+            <figcaption>Camila P. — Alumna de fuerza</figcaption>
+          </figure>
+          <figure class="card-testimonial">
+            <blockquote>“Los profes están siempre atentos a la técnica. Clases exigentes y divertidas.”</blockquote>
+            <figcaption>Lucas G. — Funcional</figcaption>
+          </figure>
+          <figure class="card-testimonial">
+            <blockquote>“Equipos nuevos, limpio y amplio. Los horarios me salvan.”</blockquote>
+            <figcaption>Sofía D. — Member full</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Instalaciones  ====== -->
+    <section id="instalaciones" class="section section-dark">
+      <div class="container">
+        <h2>Instalaciones</h2>
+        <p class="lead">Espacios diseñados para entrenar cómodo y seguro.</p>
+
+        <div class="gallery">
+          <!--imágenes libres -->
+          <figure class="g1"><img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?q=80&w=1600&auto=format&fit=crop" alt="Sala de pesas con barras y discos"></figure>
+          <figure class="g4"><img src="https://images.unsplash.com/photo-1558611848-73f7eb4001a1?q=80&w=1600&auto=format&fit=crop" alt="Salón para clases funcionales"></figure>
+          <figure class="g5"><img src="https://images.unsplash.com/photo-1570158268183-d296b2892211?q=80&w=1600&auto=format&fit=crop" alt="Rack de mancuernas ordenadas"></figure>
+          <figure> <img src="Imagen de WhatsApp 2025-09-09 a las 19.38.31_c24960ae.jpg" alt=""></figure>
+          <figure> <img src="img1.jpg" alt=""></figure>
+          <figure> <img src="img2.jpg" alt=""></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Suscripciones ====== -->
+    <section id="suscripciones" class="section">
+      <div class="container">
+        <h2>Suscripciones</h2>
+        <p class="lead">Elegí el plan que mejor se adapte a tus objetivos.</p>
+
+        <div class="pricing">
+          <!-- Plan 1 -->
+          <article class="plan">
+            <h3>Base</h3>
+            <p class="price">$14.990<span>/mes</span></p>
+            <ul>
+              <li>Acceso gimnasio: <strong>lu–vie</strong> (6–18 hs)</li>
+              <li>1 clase grupal semanal</li>
+              <li>Plan de bienvenida</li>
+              <li>Lockers compartidos</li>
+            </ul>
+            <a class="btn-outline" href="#contacto">Elegir Base</a>
+          </article>
+
+          <!-- Plan 2 (destacado) -->
+          <article class="plan featured" aria-label="Plan recomendado">
+            <div class="badge">Recomendado</div>
+            <h3>Full</h3>
+            <p class="price">$19.990<span>/mes</span></p>
+            <ul>
+              <li>Acceso <strong>ilimitado</strong> (6–23 hs)</li>
+              <li>Clases grupales ilimitadas</li>
+              <li>Seguimiento mensual con coach</li>
+              <li>Lockers individuales</li>
+            </ul>
+            <a class="btn-cta" href="#contacto">Elegir Full</a>
+          </article>
+
+          <!-- Plan 3 -->
+          <article class="plan">
+            <h3>Pro</h3>
+            <p class="price">$29.990<span>/mes</span></p>
+            <ul>
+              <li>Todo lo de Full</li>
+              <li>2 sesiones 1:1 / mes</li>
+              <li>Nutrición básica incluida</li>
+              <li>Invitar a un amigo 1 vez/mes</li>
+            </ul>
+            <a class="btn-outline" href="#contacto">Elegir Pro</a>
+          </article>
+        </div>
+
+        <div class="small-print">
+          *Incluyen acceso a duchas, toallas no incluidas.
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Contacto  ====== -->
+    <section id="contacto" class="section section-dark">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contáctanos</h2>
+          <p class="lead">Dejanos tus datos y te enviamos los planes y promos vigentes.</p>
+
+          <form class="form" action="#" method="post" aria-label="Formulario de contacto">
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre y apellido</label>
+                <input id="nombre" name="nombre" type="text" placeholder="Ej: Sol Díaz" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="telefono">Teléfono</label>
+                <input id="telefono" name="telefono" type="tel" placeholder="+54 9 11 5555-5555" required>
+              </div>
+              <div class="field">
+                <label for="plan">Plan de interés</label>
+                <select id="plan" name="plan">
+                  <option value="base">Base</option>
+                  <option value="full" selected>Full</option>
+                  <option value="pro">Pro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos tus objetivos"></textarea>
+            </div>
+
+            <div class="field check">
+              <input type="checkbox" id="newsletter" name="newsletter" checked>
+              <label for="newsletter">Quiero recibir novedades por email</label>
+            </div>
+
+            <button class="btn-cta" type="submit">Enviar consulta</button>
+          </form>
+        </div>
+
+        <aside class="contact-aside" aria-label="Datos de contacto del gimnasio">
+          <h3>Datos útiles</h3>
+          <ul>
+            <li><strong>Dirección:</strong> Av. Fuerza 1234, Morón</li>
+            <li><strong>Horarios:</strong> L–D 6:00 a 23:00</li>
+            <li><strong>Tel:</strong> (011) 4444-4444</li>
+            <li><strong>Email:</strong> info@blackiron.gym</li>
+          </ul>
+          <div> <img src="mapa.jpg" alt=""></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>&copy; 2025 Black Iron Gym</p>
+      <nav aria-label="Enlaces del pie">
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca">Acerca</a>
+        <a href="#instalaciones">Instalaciones</a>
+        <a href="#suscripciones">Suscripciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
